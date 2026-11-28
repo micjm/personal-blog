@@ -12,9 +12,9 @@ from matplotlib.ticker import PercentFormatter, MaxNLocator
 from scipy.stats import t
 
 OUT = Path(__file__).resolve().parents[2] / "content/blog/neon-rl-fried"
-# MongoDB snapshot through 2026-11-28T06:24:10.166Z. Only submitted choices.
+# MongoDB snapshot through 2026-11-28T17:52:43.107Z. Only submitted choices.
 # Each row contains (Neon picked, opponent picked).
-matchups = {"Astra": (75, 39), "Opus": (6, 11)}
+matchups = {"Astra": (193, 106), "Opus": (19, 18)}
 neon, opponent = map(sum, zip(*matchups.values()))
 n = neon + opponent
 share = neon / n
@@ -24,10 +24,10 @@ share = neon / n
 def variance_component(groups, squared_scores):
     return groups / (groups - 1) * squared_scores / n**2
 
-visitor_groups, battle_groups = 53, 38
-se = sqrt(variance_component(visitor_groups, 34.12295320785501)
-          + variance_component(battle_groups, 38.943534759046685)
-          - variance_component(131, 30.91603053435107))
+visitor_groups, battle_groups = 148, 39
+se = sqrt(variance_component(visitor_groups, 143.30555555555546)
+          + variance_component(battle_groups, 128.20408163265313)
+          - variance_component(336, 78.23809523809483))
 df = min(visitor_groups, battle_groups) - 1
 margin = t.ppf(.975, df) * se
 p_value = t.sf((share - .5) / se, df)
