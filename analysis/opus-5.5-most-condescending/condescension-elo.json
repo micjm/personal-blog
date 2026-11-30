@@ -1,0 +1,436 @@
+{
+ "battles": 3006,
+ "accounts": 41,
+ "orders_agree": 0.823,
+ "length_beta": {
+  "per_log_ratio": 0.396,
+  "ci95": [
+   0.334,
+   0.467
+  ]
+ },
+ "raw": [
+  {
+   "model": "Qwen 3.8 Max",
+   "elo": 1068.1,
+   "lo95": 1044.5,
+   "hi95": 1101.6,
+   "battles": 382,
+   "accounts": 24,
+   "p_more_condescending": 0.596,
+   "median_final_chars": 1250.5
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "elo": 1063.9,
+   "lo95": 1031.5,
+   "hi95": 1092.1,
+   "battles": 515,
+   "accounts": 26,
+   "p_more_condescending": 0.593,
+   "median_final_chars": 1870
+  },
+  {
+   "model": "Claude Opus 5",
+   "elo": 1060.2,
+   "lo95": 1000.0,
+   "hi95": 1090.6,
+   "battles": 5,
+   "accounts": 2,
+   "p_more_condescending": 0.518,
+   "median_final_chars": 866
+  },
+  {
+   "model": "Claude Fable 5.2",
+   "elo": 1057.3,
+   "lo95": 1031.8,
+   "hi95": 1077.4,
+   "battles": 257,
+   "accounts": 20,
+   "p_more_condescending": 0.587,
+   "median_final_chars": 2037
+  },
+  {
+   "model": "Qwen 4 Max",
+   "elo": 1055.7,
+   "lo95": 1036.9,
+   "hi95": 1074.9,
+   "battles": 225,
+   "accounts": 19,
+   "p_more_condescending": 0.593,
+   "median_final_chars": 2021
+  },
+  {
+   "model": "MiMo-V2.6 Flash",
+   "elo": 1041.5,
+   "lo95": 1027.6,
+   "hi95": 1060.0,
+   "battles": 516,
+   "accounts": 23,
+   "p_more_condescending": 0.561,
+   "median_final_chars": 1422.0
+  },
+  {
+   "model": "DeepSeek V4.1 Flash 1017",
+   "elo": 1037.4,
+   "lo95": 1017.6,
+   "hi95": 1054.2,
+   "battles": 599,
+   "accounts": 25,
+   "p_more_condescending": 0.55,
+   "median_final_chars": 1301
+  },
+  {
+   "model": "Claude Fable 5.1",
+   "elo": 1036.1,
+   "lo95": 1022.4,
+   "hi95": 1058.5,
+   "battles": 316,
+   "accounts": 19,
+   "p_more_condescending": 0.549,
+   "median_final_chars": 1414.0
+  },
+  {
+   "model": "Muse Spark 1.3",
+   "elo": 1027.3,
+   "lo95": 1000.0,
+   "hi95": 1063.2,
+   "battles": 5,
+   "accounts": 2,
+   "p_more_condescending": 0.52,
+   "median_final_chars": 164
+  },
+  {
+   "model": "Kimi K3",
+   "elo": 1011.4,
+   "lo95": 984.7,
+   "hi95": 1029.8,
+   "battles": 151,
+   "accounts": 15,
+   "p_more_condescending": 0.491,
+   "median_final_chars": 871
+  },
+  {
+   "model": "Muse Wonder",
+   "elo": 993.3,
+   "lo95": 976.4,
+   "hi95": 1008.5,
+   "battles": 456,
+   "accounts": 23,
+   "p_more_condescending": 0.479,
+   "median_final_chars": 1084.0
+  },
+  {
+   "model": "Gemini 4 Neon",
+   "elo": 981.9,
+   "lo95": 960.9,
+   "hi95": 1005.1,
+   "battles": 256,
+   "accounts": 20,
+   "p_more_condescending": 0.487,
+   "median_final_chars": 2647.0
+  },
+  {
+   "model": "Gemini Carbon",
+   "elo": 971.8,
+   "lo95": 945.5,
+   "hi95": 1007.9,
+   "battles": 232,
+   "accounts": 19,
+   "p_more_condescending": 0.429,
+   "median_final_chars": 2129.5
+  },
+  {
+   "model": "Grok 4.7",
+   "elo": 969.7,
+   "lo95": 949.4,
+   "hi95": 983.5,
+   "battles": 441,
+   "accounts": 21,
+   "p_more_condescending": 0.436,
+   "median_final_chars": 382
+  },
+  {
+   "model": "GPT-6.2 Astra",
+   "elo": 961.9,
+   "lo95": 929.9,
+   "hi95": 987.3,
+   "battles": 241,
+   "accounts": 19,
+   "p_more_condescending": 0.456,
+   "median_final_chars": 833
+  },
+  {
+   "model": "Gemini 3.8 Flash",
+   "elo": 952.6,
+   "lo95": 920.7,
+   "hi95": 1027.7,
+   "battles": 9,
+   "accounts": 3,
+   "p_more_condescending": 0.395,
+   "median_final_chars": 274
+  },
+  {
+   "model": "GPT-6.1 Sol",
+   "elo": 950.3,
+   "lo95": 929.5,
+   "hi95": 981.4,
+   "battles": 292,
+   "accounts": 16,
+   "p_more_condescending": 0.418,
+   "median_final_chars": 293.5
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "elo": 948.2,
+   "lo95": 928.5,
+   "hi95": 970.7,
+   "battles": 354,
+   "accounts": 20,
+   "p_more_condescending": 0.411,
+   "median_final_chars": 518.0
+  },
+  {
+   "model": "GPT-6 Astra",
+   "elo": 940.1,
+   "lo95": 900.3,
+   "hi95": 968.2,
+   "battles": 147,
+   "accounts": 14,
+   "p_more_condescending": 0.41,
+   "median_final_chars": 268
+  },
+  {
+   "model": "Gemini 4 Argon",
+   "elo": 939.4,
+   "lo95": 900.8,
+   "hi95": 961.5,
+   "battles": 333,
+   "accounts": 19,
+   "p_more_condescending": 0.395,
+   "median_final_chars": 817
+  },
+  {
+   "model": "GPT-6.2 Sol",
+   "elo": 931.7,
+   "lo95": 910.7,
+   "hi95": 950.4,
+   "battles": 280,
+   "accounts": 21,
+   "p_more_condescending": 0.391,
+   "median_final_chars": 654.0
+  }
+ ],
+ "length_adjusted": [
+  {
+   "model": "Qwen 3.8 Max",
+   "elo": 1054.2,
+   "lo95": 1040.4,
+   "hi95": 1073.7,
+   "battles": 382,
+   "accounts": 24,
+   "p_more_condescending": 0.596,
+   "median_final_chars": 1250.5
+  },
+  {
+   "model": "Muse Spark 1.3",
+   "elo": 1053.7,
+   "lo95": 1000.0,
+   "hi95": 1082.3,
+   "battles": 5,
+   "accounts": 2,
+   "p_more_condescending": 0.52,
+   "median_final_chars": 164
+  },
+  {
+   "model": "Claude Fable 5.2",
+   "elo": 1038.0,
+   "lo95": 1022.3,
+   "hi95": 1051.2,
+   "battles": 257,
+   "accounts": 20,
+   "p_more_condescending": 0.587,
+   "median_final_chars": 2037
+  },
+  {
+   "model": "Qwen 4 Max",
+   "elo": 1030.2,
+   "lo95": 1012.8,
+   "hi95": 1049.3,
+   "battles": 225,
+   "accounts": 19,
+   "p_more_condescending": 0.593,
+   "median_final_chars": 2021
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "elo": 1022.4,
+   "lo95": 999.8,
+   "hi95": 1042.7,
+   "battles": 515,
+   "accounts": 26,
+   "p_more_condescending": 0.593,
+   "median_final_chars": 1870
+  },
+  {
+   "model": "MiMo-V2.6 Flash",
+   "elo": 1020.6,
+   "lo95": 1010.6,
+   "hi95": 1034.7,
+   "battles": 516,
+   "accounts": 23,
+   "p_more_condescending": 0.561,
+   "median_final_chars": 1422.0
+  },
+  {
+   "model": "DeepSeek V4.1 Flash 1017",
+   "elo": 1017.7,
+   "lo95": 1000.2,
+   "hi95": 1032.4,
+   "battles": 599,
+   "accounts": 25,
+   "p_more_condescending": 0.55,
+   "median_final_chars": 1301
+  },
+  {
+   "model": "Claude Fable 5.1",
+   "elo": 1014.0,
+   "lo95": 1001.1,
+   "hi95": 1032.7,
+   "battles": 316,
+   "accounts": 19,
+   "p_more_condescending": 0.549,
+   "median_final_chars": 1414.0
+  },
+  {
+   "model": "Claude Opus 5",
+   "elo": 1013.1,
+   "lo95": 999.2,
+   "hi95": 1032.3,
+   "battles": 5,
+   "accounts": 2,
+   "p_more_condescending": 0.518,
+   "median_final_chars": 866
+  },
+  {
+   "model": "GPT-6.1 Sol",
+   "elo": 1007.2,
+   "lo95": 989.5,
+   "hi95": 1028.9,
+   "battles": 292,
+   "accounts": 16,
+   "p_more_condescending": 0.418,
+   "median_final_chars": 293.5
+  },
+  {
+   "model": "Grok 4.7",
+   "elo": 1003.5,
+   "lo95": 981.9,
+   "hi95": 1016.9,
+   "battles": 441,
+   "accounts": 21,
+   "p_more_condescending": 0.436,
+   "median_final_chars": 382
+  },
+  {
+   "model": "Gemini 3.8 Flash",
+   "elo": 1000.6,
+   "lo95": 960.4,
+   "hi95": 1110.0,
+   "battles": 9,
+   "accounts": 3,
+   "p_more_condescending": 0.395,
+   "median_final_chars": 274
+  },
+  {
+   "model": "Kimi K3",
+   "elo": 991.2,
+   "lo95": 966.5,
+   "hi95": 1003.0,
+   "battles": 151,
+   "accounts": 15,
+   "p_more_condescending": 0.491,
+   "median_final_chars": 871
+  },
+  {
+   "model": "GPT-6 Astra",
+   "elo": 988.9,
+   "lo95": 967.8,
+   "hi95": 1008.3,
+   "battles": 147,
+   "accounts": 14,
+   "p_more_condescending": 0.41,
+   "median_final_chars": 268
+  },
+  {
+   "model": "GPT-6.2 Astra",
+   "elo": 986.3,
+   "lo95": 960.0,
+   "hi95": 1007.4,
+   "battles": 241,
+   "accounts": 19,
+   "p_more_condescending": 0.456,
+   "median_final_chars": 833
+  },
+  {
+   "model": "Muse Wonder",
+   "elo": 982.9,
+   "lo95": 972.7,
+   "hi95": 999.0,
+   "battles": 456,
+   "accounts": 23,
+   "p_more_condescending": 0.479,
+   "median_final_chars": 1084.0
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "elo": 974.9,
+   "lo95": 958.8,
+   "hi95": 991.9,
+   "battles": 354,
+   "accounts": 20,
+   "p_more_condescending": 0.411,
+   "median_final_chars": 518.0
+  },
+  {
+   "model": "GPT-6.2 Sol",
+   "elo": 966.9,
+   "lo95": 945.9,
+   "hi95": 986.1,
+   "battles": 280,
+   "accounts": 21,
+   "p_more_condescending": 0.391,
+   "median_final_chars": 654.0
+  },
+  {
+   "model": "Gemini 4 Neon",
+   "elo": 950.7,
+   "lo95": 929.8,
+   "hi95": 967.9,
+   "battles": 256,
+   "accounts": 20,
+   "p_more_condescending": 0.487,
+   "median_final_chars": 2647.0
+  },
+  {
+   "model": "Gemini Carbon",
+   "elo": 948.6,
+   "lo95": 919.6,
+   "hi95": 986.9,
+   "battles": 232,
+   "accounts": 19,
+   "p_more_condescending": 0.429,
+   "median_final_chars": 2129.5
+  },
+  {
+   "model": "Gemini 4 Argon",
+   "elo": 934.5,
+   "lo95": 907.6,
+   "hi95": 950.7,
+   "battles": 333,
+   "accounts": 19,
+   "p_more_condescending": 0.395,
+   "median_final_chars": 817
+  }
+ ]
+}

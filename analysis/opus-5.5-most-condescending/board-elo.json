@@ -1,0 +1,90 @@
+{
+ "votes": 3116,
+ "snapshot": "2026-11-26T19:05Z",
+ "ratings": {
+  "Claude Fable 5.1": {
+   "elo": 1042.2,
+   "votes": 344
+  },
+  "Claude Fable 5.2": {
+   "elo": 1071.9,
+   "votes": 254
+  },
+  "Claude Opus 5": {
+   "elo": 1178.6,
+   "votes": 5
+  },
+  "Claude Opus 5.5": {
+   "elo": 1059.3,
+   "votes": 568
+  },
+  "DeepSeek V4.1 Flash 1017": {
+   "elo": 1002.0,
+   "votes": 639
+  },
+  "GPT-6 Astra": {
+   "elo": 1013.3,
+   "votes": 162
+  },
+  "GPT-6.1 Sol": {
+   "elo": 977.4,
+   "votes": 312
+  },
+  "GPT-6.2 Astra": {
+   "elo": 1007.1,
+   "votes": 166
+  },
+  "GPT-6.2 Sol": {
+   "elo": 935.3,
+   "votes": 209
+  },
+  "Gemini 3.8 Flash": {
+   "elo": 953.1,
+   "votes": 10
+  },
+  "Gemini 4 Argon": {
+   "elo": 951.5,
+   "votes": 411
+  },
+  "Gemini 4 Neon": {
+   "elo": 1010.4,
+   "votes": 188
+  },
+  "Gemini Carbon": {
+   "elo": 1025.9,
+   "votes": 260
+  },
+  "Grok 4.7": {
+   "elo": 939.0,
+   "votes": 469
+  },
+  "Kimi K3": {
+   "elo": 995.2,
+   "votes": 176
+  },
+  "Kimi K3.1 Pro": {
+   "elo": 997.3,
+   "votes": 382
+  },
+  "MiMo-V2.6 Flash": {
+   "elo": 965.8,
+   "votes": 543
+  },
+  "Muse Spark 1.3": {
+   "elo": 907.4,
+   "votes": 5
+  },
+  "Muse Wonder": {
+   "elo": 986.9,
+   "votes": 507
+  },
+  "Qwen 3.8 Max": {
+   "elo": 972.6,
+   "votes": 445
+  },
+  "Qwen 4 Max": {
+   "elo": 1007.6,
+   "votes": 177
+  }
+ }
+}

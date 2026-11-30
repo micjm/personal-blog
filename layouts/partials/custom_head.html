@@ -74,6 +74,38 @@
     text-decoration: underline;
   }
 
+  /* Footnotes read as inline [1] at text size, not a small superscript. */
+  sup:has(> a.footnote-ref) {
+    vertical-align: baseline;
+    font-size: inherit;
+  }
+
+  a.footnote-ref::before {
+    content: "[";
+  }
+
+  a.footnote-ref::after {
+    content: "]";
+  }
+
+  .footnotes ol {
+    list-style: none;
+    padding-left: 0;
+    counter-reset: footnote;
+  }
+
+  .footnotes li {
+    counter-increment: footnote;
+  }
+
+  .footnotes li::before {
+    content: "[" counter(footnote) "] ";
+  }
+
+  .footnotes li > p:first-child {
+    display: inline;
+  }
+
   @media (prefers-color-scheme: dark) {
     .site-footer {
       border-top-color: #2d4a54;
