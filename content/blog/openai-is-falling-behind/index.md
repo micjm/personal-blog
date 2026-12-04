@@ -1,5 +1,5 @@
 +++
-title = "OpenAI is falling behind because its models don’t do stuff people like"
+title = "OpenAI is falling behind because its models don’t do what people want"
 date = "2026-12-04T16:07:53-06:00"
 slug = "openai-is-falling-behind"
 draft = false
