@@ -24,7 +24,7 @@ To get at whether there is gaming, first I cleaned the data of Launch HNs (becau
 
 Now, to look at gaming, I look at outliers that had fast votes before hitting the front page but slow votes after. (The assumption being that gamed stories will underperform.)
 
-It does look like there’s some gaming! Normal mean reversion would expect 7 of 112 fast-starting front-page stories to finish in the bottom quarter for later votes (95% predictive range: 2 to 16), but we see 15.
+It does look like there’s some gaming! Normal mean reversion would expect 7 of 112 fast-starting front-page stories to finish in the bottom quarter for later votes (95% confidence interval: 2 to 16), but we see 15.
 
 Here’s a similar chart by ratio of early votes to late votes
 
