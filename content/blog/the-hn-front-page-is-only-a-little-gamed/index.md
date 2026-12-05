@@ -12,7 +12,7 @@ Luckily, the [Every Minute of Hacker News](https://github.com/social-protocols/h
 
 Here’s the first 12 hours of every submission that cross five points from the data:
 
-[![First 12 hours of submission scores; estimated median of all stories in orange.](trajectories.webp)](trajectories.webp)
+[![First 12 hours of submission scores, with the estimated all-story mean in purple and median in orange.](trajectories.webp)](trajectories.webp)
 
 To get at whether there is gaming, first I cleaned the data of Launch HNs (because some are YC company launches) and stories promoted from the second chance pool. Then I normalized the data by each hour of a full week (because vote volumes vary a lot). Here’s the full week vote counts and normalization:
 
