@@ -8,7 +8,9 @@ showFooter = true
 
 This morning, [a story about paid X launches](https://news.ycombinator.com/item?id=50772169) hit the front page of HN. This made me wonder: how often are HN posts gamed to hit the front page?
 
-Luckily, [someone has collected data](https://github.com/social-protocols/hacker-news-data) on the 1,500 newest HN submissions every minute for a period of just over four months, from November 23, 2021 to April 3, 2022. Here’s the first 12 hours of every submission I saw cross five points on day one, with the estimated median for all 111,394 eligible stories in orange.
+Luckily, the [Every Minute of Hacker News](https://github.com/social-protocols/hacker-news-data) project has collected data on HN submissions every minute for a period of just over four months, starting in Nov 2021!
+
+Here’s the first 12 hours of every submission that cross five points from the data:
 
 [![First 12 hours of submission scores; estimated median of all stories in orange.](trajectories.webp)](trajectories.webp)
 
