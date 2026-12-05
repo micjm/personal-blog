@@ -30,4 +30,8 @@ Here’s a similar chart by ratio of early votes to late votes
 
 [![Ratio of early votes to later votes for earlier and holdout bursts.](ratio.webp)](ratio.webp)
 
-So in general we see perhaps 8 gamed stories hitting the front page in 1.3 months, or about 0.2 per day, if gaming explains all eight excess cases. This isn’t actually that bad given the incentives.
+To get a sense of volume, I held out the last 40 days of data, and applied the above outlier detection.
+
+[![Cumulative count of holdout outliers: 15 observed versus 7 expected, an excess of 8.](holdout.svg)](holdout.svg)
+
+I see perhaps 8 gamed stories hitting the front page, or about 0.2 per day. Not bad! I can live with a gamed story on front page every 5 days.
