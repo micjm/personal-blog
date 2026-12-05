@@ -1,5 +1,5 @@
 +++
-title = "The HN front page is only a little gamed"
+title = "The HN front page is not (mostly) not gamed"
 date = "2026-12-05T09:00:00-06:00"
 slug = "the-hn-front-page-is-only-a-little-gamed"
 draft = true
