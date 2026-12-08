@@ -30,6 +30,8 @@ Then open <http://localhost:1313>.
 hugo new content blog/my-post.md
 ```
 
+Every new blog post, including a page bundle, should have `showFooter = true` in its front matter to display the standard Agent Duel footer. The blog archetype sets this automatically.
+
 Edit the generated Markdown file and change `draft = true` to `draft = false` when it is ready to publish.
 
 ## Production build
