@@ -3,6 +3,7 @@ title = "Nano Banana v3 vs v2.1"
 date = "2026-12-08T13:13:02-06:00"
 slug = "nano-banana-v3-vs-v2-1"
 draft = false
+showFooter = true
 spacePromptHeadings = true
 voteSnapshot = "2026-12-08T19:13:15.587Z"
 votesAtSnapshot = 7001
