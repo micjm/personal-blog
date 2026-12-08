@@ -125,3 +125,14 @@
   }
 </style>
 {{ end }}
+{{ if .Params.spacePromptHeadings }}
+<style>
+  #where-nano-banana-3-shines {
+    margin-block-start: 4rem;
+  }
+
+  content p:has(> strong:only-child):has(+ table) {
+    margin-block-start: 3rem;
+  }
+</style>
+{{ end }}
