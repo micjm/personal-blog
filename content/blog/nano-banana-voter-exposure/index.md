@@ -2,7 +2,7 @@
 title = "HN voters liked Nano Banana 3 the more they were exposed to it"
 date = "2026-12-09T07:22:00-06:00"
 slug = "nano-banana-voter-exposure"
-draft = true
+draft = false
 showFooter = true
 spacePromptHeadings = true
 voteSnapshot = "2026-12-09T12:53:01.150Z"
