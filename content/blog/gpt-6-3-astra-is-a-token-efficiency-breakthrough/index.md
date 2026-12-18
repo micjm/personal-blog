@@ -1,5 +1,5 @@
 +++
-title = "GPT 6.3 Astra is a token efficiency breakthrough"
+title = "GPT 6.3 Astra is a breakthrough in terms of efficient high performance"
 date = "2026-12-18T14:39:27-06:00"
 slug = "gpt-6-3-astra-is-a-token-efficiency-breakthrough"
 draft = false
