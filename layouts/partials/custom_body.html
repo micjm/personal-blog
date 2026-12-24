@@ -1,6 +1,14 @@
 {{ with .Site.Params.goatcounterCode }}
 <!-- GoatCounter: page views, referrers, outbound link clicks. -->
 <script>
+  // Keep Simple Newsletter visits separate from generic email referrers.
+  const newsletterParams = new URLSearchParams(window.location.search);
+  if (newsletterParams.get('utm_source') === 'simple-newsletter.com' &&
+      newsletterParams.get('utm_medium') === 'email') {
+    window.goatcounter = window.goatcounter || {};
+    window.goatcounter.referrer = 'Simple Newsletter';
+  }
+
   // Tag outbound links so GoatCounter records clicks on them as events.
   // Runs before the async count.js, which binds handlers on load.
   document.querySelectorAll('a[href^="http"]').forEach(function (a) {
