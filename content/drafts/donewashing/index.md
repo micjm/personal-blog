@@ -29,6 +29,8 @@ Here’s the chart just for hard tasks:
 
 [![Each model’s rate of false completion claims compared with its opponents on the same hard tasks. GPT-6.2 Sol had the largest estimated gap at +10.2 percentage points and Muse Ember 1.1 the lowest at −17.4.](models-hard.png)](models-hard.svg)
 
+Here is a live link to our [Agent Duel data on this](https://agentduel.com/leaderboard/tags?metric=false_completion).
+
 ## Do users reward false claims of completion?
 
 Yes, users prefer the agent that signaled completion. Here are cases where both agents failed to complete:
