@@ -1,7 +1,8 @@
 +++
 title = "Agents aren't sycophantic but they lie about finishing the work"
 date = "2026-12-18T15:01:14-06:00"
-slug = "donewashing"
+url = "/drafts/false-completion-claims/"
+aliases = ["/drafts/donewashing/"]
 draft = false
 showFooter = true
 +++
@@ -16,21 +17,19 @@ To study this, I tagged Agent Duel battles with two tags: “signaled completion
 
 [![Agents signaled completion on unfinished work in 14.0% of attempts under 10,000 output tokens, 19.1% from 10,000 to under 100,000, and 30.1% at 100,000 or more.](output-tokens.png)](output-tokens.svg)
 
-I think a fun name for this is “donewashing”.
+## Does relative effort matter?
 
-## Donewashing and relative effort
+Then I wondered if agents signal even more when they put in relatively more effort. Using an opponent’s effort, estimated by output tokens, as a control, I found that agents who went the extra mile were more likely to say they’d finished when they hadn’t.
 
-Then I wondered if agents signal even more when they put in relatively more effort. Using an opponents effort, estimated by output tokens, as a control, I found that agents who went the extra mile were more likely to donewash.
+[![The rate of false completion claims for the agent using more output tokens minus its opponent’s rate was −0.2 percentage points below 2×, −1.5 points from 2× to under 4×, +3.9 points from 4× to under 8×, and +15.3 points at 8× or more.](effort.png)](effort.svg)
 
-[![The donewashing rate for the agent using more output tokens minus its opponent’s rate was −0.2 percentage points below 2×, −1.5 points from 2× to under 4×, +3.9 points from 4× to under 8×, and +15.3 points at 8× or more.](effort.png)](effort.svg)
-
-## Which models donewash the most?
+## Which models falsely claim completion most often?
 
 Here’s the chart just for hard tasks:
 
-[![Donewashing on hard tasks compared with each model’s opponents in the same battles. GPT-6.2 Sol had the largest estimated gap at +10.2 percentage points and Muse Ember 1.1 the lowest at −17.4.](models-hard.png)](models-hard.svg)
+[![Each model’s rate of false completion claims compared with its opponents on the same hard tasks. GPT-6.2 Sol had the largest estimated gap at +10.2 percentage points and Muse Ember 1.1 the lowest at −17.4.](models-hard.png)](models-hard.svg)
 
-## Do users reward donewashing
+## Do users reward false claims of completion?
 
 Yes, users prefer the agent that signaled completion. Here are cases where both agents failed to complete:
 
