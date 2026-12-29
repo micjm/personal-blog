@@ -6,7 +6,7 @@ draft = false
 showFooter = true
 +++
 
-Anthropic recently pulled the ladder up behind them. Claude Opus 5.6 will no longer help with model pretraining. With this change, Hacker News sensed an increase in refusals overall and out poured a stream of stories about Opus 5.6 refusing to do banal stuff like [sort ebooks](https://news.ycombinator.com/item?id=51106498), [add a logo to a gift card](https://news.ycombinator.com/item?id=51055351) or [check a proof](https://news.ycombinator.com/item?id=51078293).
+Anthropic recently pulled the ladder up behind them. Claude Opus 5.6 will no longer help with [model pretraining](https://www.anthropic.com/news/expanding-safeguards-ai-research). With this change, Hacker News sensed an increase in refusals overall and out poured a stream of stories about Opus 5.6 refusing to do banal stuff like [sort ebooks](https://news.ycombinator.com/item?id=51106498), [add a logo to a gift card](https://news.ycombinator.com/item?id=51055351) or [check a proof](https://news.ycombinator.com/item?id=51078293).
 
 So when I was building a [leaderboard for refusals](https://agentduel.com/leaderboard/tags?metric=refusal&early=1), I was surprised to see Opus 5.6 dead last!
 
