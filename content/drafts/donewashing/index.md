@@ -1,5 +1,5 @@
 +++
-title = "I failed to find sycophantic agents, but I found them lying about finishing the work"
+title = "Agents lie about finishing work"
 date = "2026-12-18T15:01:14-06:00"
 url = "/drafts/false-completion-claims/"
 aliases = ["/drafts/donewashing/"]
