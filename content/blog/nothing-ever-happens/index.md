@@ -28,7 +28,7 @@ Since rank doesn’t tell us much, I thought I’d tag the predictions and see w
 
 I then fit a regression on only non-consensus predictions. Here are the features that the model ended up with
 
-[![Best predictors, holding consensus labels fixed. Predicting that an event won’t happen has a coefficient of +0.64 at consensus 3/5. Multiple conditions have a coefficient of −0.65.](best-predictors.png)](best-predictors.svg)
+[![Best predictors among non-consensus predictions. The 2009–25 model has six predictors. At consensus 3/5, predicting that an event won’t happen has a log-odds coefficient of +0.50 and multiple conditions have a coefficient of −0.64. Whiskers show 95% confidence intervals.](best-predictors.png)](best-predictors.svg)
 
 Then, I ran the model on the 2027 thread. Here are the most likely predictions that are tagged as not consensus:
 
