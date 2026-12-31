@@ -30,7 +30,7 @@ I then fit a regression on only non-consensus predictions. Here are the features
 
 [![Best predictors among non-consensus predictions. The 2009–25 model has six predictors. At consensus 3/5, predicting that an event won’t happen has a log-odds coefficient of +0.50 and multiple conditions have a coefficient of −0.64. Whiskers show 95% confidence intervals.](best-predictors.png)](best-predictors.svg)
 
-Then, I ran the model on the 2027 thread. Here are the most likely predictions that are tagged as not consensus:
+Then, I ran the model on the 2027 thread, only on predictions tagged as non-consensus. Here were the best non-consensus predictions for 2027:
 
 ### 1. [RickS](https://news.ycombinator.com/user?id=RickS)
 
