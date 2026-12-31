@@ -1,7 +1,8 @@
 +++
 title = "Hacker News' best predictions for 2027"
 date = "2026-12-31T12:48:00-06:00"
-slug = "nothing-ever-happens"
+slug = "hacker-news-best-predictions-for-2027"
+aliases = ["/blog/nothing-ever-happens/"]
 draft = false
 showFooter = true
 +++
